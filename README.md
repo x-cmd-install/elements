@@ -24,16 +24,6 @@ Total: **51,085** lines of code across **351** files in the top 5 languages.
 | Json | 1,914 | 0 | 6 | 35 |
 | JavaScript | 252 | 25 | 20 | 15 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.4 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/stoplightio/elements>
@@ -47,22 +37,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,474 · **Forks**: 256 · **Open issues**: 826 · **Contributors**: 73
+- **Stars**: 2,475 · **Forks**: 256 · **Open issues**: 826 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 273 · **Merged PRs**: 1564 · **Open PRs**: 47 · **Closed issues**: 611 · **Open issues**: 215 · **Commits**: 1667
+- **Releases**: 273 · **Merged PRs**: 1564 · **Open PRs**: 48 · **Closed issues**: 611 · **Open issues**: 215 · **Commits**: 1667
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 6 | 7 | 0 | 0 | 9 |
-| last60d | 2026-10-25 | 0 | 12 | 9 | 0 | 0 | 12 |
-| 90d | 2026-09-25 | 0 | 32 | 9 | 0 | 0 | 32 |
-| last180d | 2026-06-27 | 0 | 59 | 11 | 0 | 1 | 61 |
-| 360d | 2025-12-29 | 0 | 115 | 16 | 0 | 9 | 123 |
-| last720d | 2025-01-03 | 0 | 144 | 36 | 2 | 31 | 144 |
+| 30d | 2026-11-25 | 0 | 6 | 8 | 0 | 0 | 9 |
+| last60d | 2026-10-26 | 0 | 12 | 10 | 0 | 0 | 12 |
+| 90d | 2026-09-26 | 0 | 32 | 10 | 0 | 0 | 32 |
+| last180d | 2026-06-28 | 0 | 59 | 12 | 0 | 1 | 61 |
+| 360d | 2025-12-30 | 0 | 115 | 17 | 0 | 9 | 123 |
+| last720d | 2025-01-04 | 0 | 144 | 37 | 2 | 31 | 144 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for elements lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:54:31Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:04:06Z._

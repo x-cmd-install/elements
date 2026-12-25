@@ -24,16 +24,6 @@ x install elements
 | Json | 1,914 | 0 | 6 | 35 |
 | JavaScript | 252 | 25 | 20 | 15 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.4 / 10**
-
-评分最低的几项:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/stoplightio/elements>
@@ -47,22 +37,22 @@ x install elements
 
 ## 流行度
 
-- **Star**: 2,474 · **Fork**: 256 · **开放 issue**: 826 · **贡献者**: 73
+- **Star**: 2,475 · **Fork**: 256 · **开放 issue**: 826 · **贡献者**: 73
 
 ## 累计统计
 
-- **发布数**: 273 · **已合并 PR**: 1564 · **开放 PR**: 47 · **已关闭 issue**: 611 · **开放 issue**: 215 · **提交数**: 1667
+- **发布数**: 273 · **已合并 PR**: 1564 · **开放 PR**: 48 · **已关闭 issue**: 611 · **开放 issue**: 215 · **提交数**: 1667
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 6 | 7 | 0 | 0 | 9 |
-| last60d | 2026-10-25 | 0 | 12 | 9 | 0 | 0 | 12 |
-| 90d | 2026-09-25 | 0 | 32 | 9 | 0 | 0 | 32 |
-| last180d | 2026-06-27 | 0 | 59 | 11 | 0 | 1 | 61 |
-| 360d | 2025-12-29 | 0 | 115 | 16 | 0 | 9 | 123 |
-| last720d | 2025-01-03 | 0 | 144 | 36 | 2 | 31 | 144 |
+| 30d | 2026-11-25 | 0 | 6 | 8 | 0 | 0 | 9 |
+| last60d | 2026-10-26 | 0 | 12 | 10 | 0 | 0 | 12 |
+| 90d | 2026-09-26 | 0 | 32 | 10 | 0 | 0 | 32 |
+| last180d | 2026-06-28 | 0 | 59 | 12 | 0 | 1 | 61 |
+| 360d | 2025-12-30 | 0 | 115 | 17 | 0 | 9 | 123 |
+| last720d | 2025-01-04 | 0 | 144 | 37 | 2 | 31 | 144 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ elements 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:54:32Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:04:07Z._
